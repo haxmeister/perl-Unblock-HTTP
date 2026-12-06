@@ -30,6 +30,7 @@ BEGIN {
         (my $path = $package) =~ s{::}{/}g;
         $INC{"$path.pm"} = __FILE__;
         no strict 'refs';
+        ${$package . '::VERSION'} = '0.13';
         *{$package . '::new'} = sub {
             my ($class, %options) = @_;
             bless { options => \%options, received => [], writable => 1 }, $class;
