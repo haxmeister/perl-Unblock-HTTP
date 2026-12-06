@@ -5,6 +5,7 @@ on:
     branches:
       - feature/high-level-client-server
       - main
+      - fix/optional-engine-versions
   pull_request:
   workflow_dispatch:
 
